@@ -55,11 +55,9 @@ Generates 8–15 distinct R&D improvement ideas scoped to focus areas you select
 Evaluates selected ideas with BUILD NOW / DELAY / DROP verdicts, scores, friction ratings, hidden complexity analysis, and ranked output.
 
 ---
-
-## Built By
-
-MainbyteLabs | Philadelphia, PA
-github.com/MR-MainbyteLabs | mr.mainbytelabs@gmail.com
-
-Origin
+## Origin
 This tool was converted from the Guided Build Framework (github.com/BleedingCodes/guided-build-framework) — a prompt-based system for idea generation and execution-focused evaluation. The framework defined the evaluation logic and stress test criteria. This repo is the full implementation: browser UI, local proxy, CLI, and three deployment options built from that foundation.
+
+## Built by MainbyteLabs
+Technical documentation and Python tooling for electronics labs and hardware teams — developed with AI, directed and tested by a working electronics technician.
+https://github.com/MR-MainbyteLabs
