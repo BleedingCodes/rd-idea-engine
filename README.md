@@ -1,6 +1,6 @@
 # R&D Idea Engine
 
-**MainbyteLabs | mr.mainbytelabs@gmail.com | github.com/MR-MainbyteLabs**
+# *DISCLOSURE: MADE WITH AI*
 
 Execution-focused R&D research and stress-test tool. Point it at any company or product, generate improvement ideas from publicly available information, select the ones worth pursuing, and run them through an aggressive stress test before committing any time to them.
 
@@ -58,6 +58,3 @@ Evaluates selected ideas with BUILD NOW / DELAY / DROP verdicts, scores, frictio
 ## Origin
 This tool was converted from the Guided Build Framework (github.com/BleedingCodes/guided-build-framework) — a prompt-based system for idea generation and execution-focused evaluation. The framework defined the evaluation logic and stress test criteria. This repo is the full implementation: browser UI, local proxy, CLI, and three deployment options built from that foundation.
 
-## Built by MainbyteLabs
-Technical documentation and Python tooling for electronics labs and hardware teams — developed with AI, directed and tested by a working electronics technician.
-https://github.com/MR-MainbyteLabs
