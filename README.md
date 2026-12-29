@@ -58,3 +58,4 @@ Evaluates selected ideas with BUILD NOW / DELAY / DROP verdicts, scores, frictio
 ## Origin
 This tool was converted from the Guided Build Framework (github.com/BleedingCodes/guided-build-framework) — a prompt-based system for idea generation and execution-focused evaluation. The framework defined the evaluation logic and stress test criteria. This repo is the full implementation: browser UI, local proxy, CLI, and three deployment options built from that foundation.
 
+Copyright (c) 2026 Michael Rivera
